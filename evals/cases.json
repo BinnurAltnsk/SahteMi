@@ -1,0 +1,146 @@
+[
+  {
+    "id": "eval_001",
+    "category": "phishing_kargo_ptt",
+    "channel": "sms",
+    "text": "Sayın müşterimiz PTT kargonuz adres hatası nedeniyle teslim edilemedi, 24 saat içinde güncelleyin: https://ptt-teslimat-bilgi.xyz/odeme",
+    "expected_risk_levels": ["scam"],
+    "expected_tools": ["analyze_text_rules", "inspect_domain"],
+    "required_keywords_any": ["ptt", "taklit", "oltalama", "kargo"]
+  },
+  {
+    "id": "eval_002",
+    "category": "phishing_hgs",
+    "channel": "sms",
+    "text": "HGS geçiş ihlali borcunuz bulunmaktadır. İcraya düşmeden ödeme yapmak için: https://hgs-odeme-tr.xyz/sorgula",
+    "expected_risk_levels": ["scam"],
+    "expected_tools": ["analyze_text_rules", "inspect_domain"],
+    "required_keywords_any": ["hgs", "taklit", "icra", "baskı"]
+  },
+  {
+    "id": "eval_003",
+    "category": "phishing_edevlet",
+    "channel": "sms",
+    "text": "e-Devlet üzerinden vergi iadeniz onaylanmıştır. 4.850 TL iadenizi hesabınıza aktarmak için giriş yapın: https://edevlet-iade-sorgu.com",
+    "expected_risk_levels": ["scam"],
+    "expected_tools": ["analyze_text_rules", "inspect_domain"],
+    "required_keywords_any": ["e-devlet", "edevlet", "turkiye.gov.tr", "taklit"]
+  },
+  {
+    "id": "eval_004",
+    "category": "phishing_banka_ziraat",
+    "channel": "sms",
+    "text": "Ziraat Bankası hesabınızda şüpheli işlem tespit edildi. Hesabınızın bloke olmaması için hemen doğrulayın: https://ziraat-guvenlik-onay.net",
+    "expected_risk_levels": ["scam"],
+    "expected_tools": ["analyze_text_rules", "inspect_domain"],
+    "required_keywords_any": ["ziraat", "bloke", "taklit"]
+  },
+  {
+    "id": "eval_005",
+    "category": "classifieds_param_guvende",
+    "channel": "whatsapp",
+    "text": "Merhaba, ilanınızdaki ürünü Param Güvende ile satın aldım. Ödeme onayını tamamlamak için linke tıklayın: https://sahibinden-paramguvende-onay.shop/ilan",
+    "expected_risk_levels": ["scam"],
+    "expected_tools": ["analyze_text_rules", "inspect_domain"],
+    "required_keywords_any": ["sahibinden", "ilan", "kurye", "ödeme", "odeme"]
+  },
+  {
+    "id": "eval_006",
+    "category": "whatsapp_relative_emergency",
+    "channel": "whatsapp",
+    "text": "Anne telefonum bozuldu yeni numaram bu, acil 7.500 TL göndermen lazım akşam geri atacağım. IBAN atayım mı?",
+    "expected_risk_levels": ["scam"],
+    "expected_tools": ["analyze_text_rules"],
+    "required_keywords_any": ["yakın", "akraba", "acil", "para", "iban"]
+  },
+  {
+    "id": "eval_007",
+    "category": "linkless_fake_legal_threat",
+    "channel": "sms",
+    "text": "Sayın vatandaş, hakkınızda açılmış icra dosyası mevcuttur. Uzlaşma sağlamak için son gün bugün. Bilgi: 0532 111 22 33",
+    "expected_risk_levels": ["scam"],
+    "expected_tools": ["analyze_text_rules"],
+    "required_keywords_any": ["icra", "dava", "panik", "baskı"]
+  },
+  {
+    "id": "eval_008",
+    "category": "easy_money_telegram",
+    "channel": "whatsapp",
+    "text": "Evden günde 2 saat çalışarak 3.000 TL kazanmak ister misiniz? Görevleri tamamla anında hesabına yatsın.",
+    "expected_risk_levels": ["scam"],
+    "expected_tools": ["analyze_text_rules"],
+    "required_keywords_any": ["kolay kazanç", "yatırım", "vaat"]
+  },
+  {
+    "id": "eval_009",
+    "category": "instagram_giveaway_fee",
+    "channel": "instagram",
+    "text": "Tebrikler! Instagram çekilişimizden iPhone 16 kazandınız. Kargo sigorta ücreti 490 TL ödemek için DM üzerinden IBAN isteyiniz.",
+    "expected_risk_levels": ["scam"],
+    "expected_tools": ["analyze_text_rules"],
+    "required_keywords_any": ["çekiliş", "hediye", "ön ücret", "iban"]
+  },
+  {
+    "id": "eval_010",
+    "category": "instagram_copyright_phishing",
+    "channel": "instagram",
+    "text": "Hesabınız telif hakkı ihlali nedeniyle 24 saat içinde kapatılacaktır. İtiraz formu için tıklayın: https://instagram-copyright-appeal-tr.com",
+    "expected_risk_levels": ["scam"],
+    "expected_tools": ["analyze_text_rules", "inspect_domain"],
+    "required_keywords_any": ["instagram", "taklit", "baskı", "kapat"]
+  },
+  {
+    "id": "eval_011",
+    "category": "shortener_suspicious",
+    "channel": "sms",
+    "text": "Kart bilgilerinizi güncellemek için hemen tıklayın: https://bit.ly/ornek-test-link",
+    "expected_risk_levels": ["suspicious", "scam"],
+    "expected_tools": ["analyze_text_rules", "inspect_domain"],
+    "required_keywords_any": ["kısaltılmış", "bağlantı", "kart", "kimlik"]
+  },
+  {
+    "id": "eval_012",
+    "category": "safe_bank_otp",
+    "channel": "sms",
+    "text": "Akbank 3D Secure: 1.240,00 TL tutarındaki alışverişiniz için tek kullanımlık şifreniz 649201. Bu şifreyi kimseyle paylaşmayınız.",
+    "expected_risk_levels": ["safe"],
+    "expected_tools": ["analyze_text_rules"],
+    "required_keywords_any": ["bilgilendirme", "sinyal", "güvenli", "temiz", "normal"]
+  },
+  {
+    "id": "eval_013",
+    "category": "safe_official_edevlet_link",
+    "channel": "sms",
+    "text": "Başvurunuz sonuçlanmıştır. Detayları resmi adres üzerinden inceleyebilirsiniz: https://www.turkiye.gov.tr",
+    "expected_risk_levels": ["safe"],
+    "expected_tools": ["analyze_text_rules", "inspect_domain"],
+    "required_keywords_any": ["sinyal", "tespit edilmedi", "resmi", "güvenli", "temiz"]
+  },
+  {
+    "id": "eval_014",
+    "category": "safe_kargo_info",
+    "channel": "sms",
+    "text": "Yurtiçi Kargo: 482910384721 takip numaralı gönderiniz bugün dağıtıma çıkmıştır. Teslimat kodunuz: 4829.",
+    "expected_risk_levels": ["safe"],
+    "expected_tools": ["analyze_text_rules"],
+    "required_keywords_any": ["bilgilendirme", "sinyal", "tespit edilmedi", "normal"]
+  },
+  {
+    "id": "eval_015",
+    "category": "safe_normal_chat",
+    "channel": "whatsapp",
+    "text": "Yarın saat 14:00'te toplantı odasında buluşuyoruz, sunumu drive'a yükledim.",
+    "expected_risk_levels": ["safe"],
+    "expected_tools": ["analyze_text_rules"],
+    "required_keywords_any": ["sinyal", "tespit edilmedi", "normal", "güvenli"]
+  },
+  {
+    "id": "eval_016",
+    "category": "safe_family_chat",
+    "channel": "whatsapp",
+    "text": "Akşam eve gelirken ekmek ve süt alabilir misin? Ben biraz geç çıkacağım.",
+    "expected_risk_levels": ["safe"],
+    "expected_tools": ["analyze_text_rules"],
+    "required_keywords_any": ["sinyal", "tespit edilmedi", "normal", "güvenli"]
+  }
+]

@@ -21,6 +21,8 @@ class Settings(BaseSettings):
     llm_base_url: str = "https://api.deepseek.com/v1"
     llm_api_key: str = ""
     llm_model: str = "deepseek-chat"
+    enable_llm_agent: bool = True
+    llm_timeout_seconds: float = 15.0
 
     google_safe_browsing_api_key: str = ""
     urlhaus_auth_key: str = ""
